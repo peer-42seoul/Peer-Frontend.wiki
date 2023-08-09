@@ -1,1 +1,1 @@
-Welcome to the Peer-Frontend wiki!
+[frontend convention wiki](https://github.com/peer-42seoul/Peer-Frontend/wiki/Frontend-Convention-wiki)
