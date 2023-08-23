@@ -31,7 +31,7 @@
 
 ###   1-4. 커밋 컨벤션
 
-  - Chat-gpt 이용 히나님 프롬프트 활용 [[링크 참조](https://chat.openai.com/share/9f0ad2e7-b851-451e-8e50-4883bf72854e)](https://chat.openai.com/share/9f0ad2e7-b851-451e-8e50-4883bf72854e)
+  - Chat-gpt 이용 히나님 프롬프트 활용 [[링크 참조](https://chat.openai.com/share/f5721b40-1470-4886-b71e-1e865e77ebb7)
 
   > ex) `Feat: 커밋 명` (50자)
   > Feat : 새로운 기능 추가
